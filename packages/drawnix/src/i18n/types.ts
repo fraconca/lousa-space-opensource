@@ -148,6 +148,10 @@ export interface Translations {
   'templates.orgChart.description': string;
   'templates.taskBoard.name': string;
   'templates.taskBoard.description': string;
+  'templates.lessonPlan.name': string;
+  'templates.lessonPlan.description': string;
+  'templates.kwlChart.name': string;
+  'templates.kwlChart.description': string;
   'templates.error': string;
   'templates.close': string;
 

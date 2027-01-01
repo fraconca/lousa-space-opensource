@@ -12,7 +12,7 @@ import type { Translations } from '../../i18n/types';
 export type TemplateKind = 'markdown' | 'mermaid';
 
 export interface BoardTemplate {
-  id: 'mindMap' | 'flowchart' | 'orgChart' | 'taskBoard';
+  id: 'mindMap' | 'flowchart' | 'orgChart' | 'taskBoard' | 'lessonPlan' | 'kwlChart';
   kind: TemplateKind;
   nameKey: keyof Translations;
   descriptionKey: keyof Translations;
@@ -78,5 +78,43 @@ export const BOARD_TEMPLATES: BoardTemplate[] = [
 
 ## Feito
 - Tarefa concluída`,
+  },
+  {
+    id: 'lessonPlan',
+    kind: 'markdown',
+    nameKey: 'templates.lessonPlan.name',
+    descriptionKey: 'templates.lessonPlan.description',
+    definition: `# Plano de aula
+
+## Objetivo
+- O que a turma vai aprender
+
+## Abertura
+- Pergunta ou situação para começar
+
+## Desenvolvimento
+- Explicação e atividade principal
+
+## Prática
+- Exercício em duplas ou grupos
+
+## Fechamento
+- Retomada do objetivo e tarefa de casa`,
+  },
+  {
+    id: 'kwlChart',
+    kind: 'markdown',
+    nameKey: 'templates.kwlChart.name',
+    descriptionKey: 'templates.kwlChart.description',
+    definition: `# Sei, quero saber, aprendi
+
+## O que já sei
+- Conhecimento de partida da turma
+
+## O que quero saber
+- Perguntas para investigar
+
+## O que aprendi
+- Descobertas ao final da aula`,
   },
 ];

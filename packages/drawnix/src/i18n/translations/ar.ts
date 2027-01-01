@@ -146,6 +146,10 @@ const arTranslations: Translations = {
   'templates.orgChart.description': 'الإدارة والتنسيق والفرق.',
   'templates.taskBoard.name': 'لوحة مهام',
   'templates.taskBoard.description': 'للتنفيذ وقيد التنفيذ وتم، مع بطاقات مثال.',
+  'templates.lessonPlan.name': 'خطة درس',
+  'templates.lessonPlan.description': 'الهدف والافتتاح والتطوير والممارسة والختام.',
+  'templates.kwlChart.name': 'أعرف، أريد أن أعرف، تعلمت',
+  'templates.kwlChart.description': 'جدول لفتح موضوع وإغلاقه مع الفصل.',
   'templates.error': 'تعذر إدراج القالب. حاول مرة أخرى.',
   'templates.close': 'إغلاق',
 

@@ -147,6 +147,10 @@ const zhTranslations: Translations = {
   'templates.orgChart.description': '领导、协调和团队。',
   'templates.taskBoard.name': '任务看板',
   'templates.taskBoard.description': '待办、进行中和已完成，附示例卡片。',
+  'templates.lessonPlan.name': '教案',
+  'templates.lessonPlan.description': '目标、导入、展开、练习和总结。',
+  'templates.kwlChart.name': '已知、想知、已学',
+  'templates.kwlChart.description': '与全班一起开启和收尾一个主题的表格。',
   'templates.error': '无法插入模板，请重试。',
   'templates.close': '关闭',
 

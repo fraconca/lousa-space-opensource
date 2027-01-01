@@ -149,6 +149,10 @@ const ruTranslations: Translations = {
   'templates.orgChart.description': 'Руководство, координация и команды.',
   'templates.taskBoard.name': 'Доска задач',
   'templates.taskBoard.description': 'Сделать, в работе и готово, с примерами карточек.',
+  'templates.lessonPlan.name': 'План урока',
+  'templates.lessonPlan.description': 'Цель, начало, основная часть, практика и итог.',
+  'templates.kwlChart.name': 'Знаю, хочу знать, узнал',
+  'templates.kwlChart.description': 'Таблица, чтобы начать и завершить тему с классом.',
   'templates.error': 'Не удалось вставить шаблон. Попробуйте ещё раз.',
   'templates.close': 'Закрыть',
 

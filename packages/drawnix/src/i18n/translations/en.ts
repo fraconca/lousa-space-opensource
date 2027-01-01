@@ -146,6 +146,10 @@ const enTranslations: Translations = {
   'templates.orgChart.description': 'Leadership, coordination and teams.',
   'templates.taskBoard.name': 'Task board',
   'templates.taskBoard.description': 'To do, doing and done, with example cards.',
+  'templates.lessonPlan.name': 'Lesson plan',
+  'templates.lessonPlan.description': 'Goal, opening, development, practice and wrap-up.',
+  'templates.kwlChart.name': 'Know, want to know, learned',
+  'templates.kwlChart.description': 'Chart to open and close a topic with the class.',
   'templates.error': 'Could not insert the template. Please try again.',
   'templates.close': 'Close',
 

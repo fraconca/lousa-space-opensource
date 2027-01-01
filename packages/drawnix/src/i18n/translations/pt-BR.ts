@@ -146,6 +146,10 @@ const ptBRTranslations: Translations = {
   'templates.orgChart.description': 'Direção, coordenação e equipes.',
   'templates.taskBoard.name': 'Quadro de tarefas',
   'templates.taskBoard.description': 'A fazer, fazendo e feito, com cartões de exemplo.',
+  'templates.lessonPlan.name': 'Plano de aula',
+  'templates.lessonPlan.description': 'Objetivo, abertura, desenvolvimento, prática e fechamento.',
+  'templates.kwlChart.name': 'Sei, quero saber, aprendi',
+  'templates.kwlChart.description': 'Quadro para abrir e fechar um tema com a turma.',
   'templates.error': 'Não foi possível inserir o modelo. Tente de novo.',
   'templates.close': 'Fechar',
 

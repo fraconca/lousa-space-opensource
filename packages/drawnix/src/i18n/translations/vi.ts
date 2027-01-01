@@ -149,6 +149,10 @@ const viTranslations: Translations = {
   'templates.orgChart.description': 'Ban lãnh đạo, điều phối và các đội.',
   'templates.taskBoard.name': 'Bảng công việc',
   'templates.taskBoard.description': 'Cần làm, đang làm và đã xong, kèm thẻ ví dụ.',
+  'templates.lessonPlan.name': 'Kế hoạch bài học',
+  'templates.lessonPlan.description': 'Mục tiêu, mở đầu, phát triển, thực hành và kết thúc.',
+  'templates.kwlChart.name': 'Biết, muốn biết, đã học',
+  'templates.kwlChart.description': 'Bảng để mở và khép lại một chủ đề cùng lớp.',
   'templates.error': 'Không thể chèn mẫu. Vui lòng thử lại.',
   'templates.close': 'Đóng',
 

@@ -15,6 +15,12 @@ versões de lá são do projeto original e não se confundem com as daqui.
 
 ## [Não lançado]
 
+### Adicionado
+
+- Dois modelos prontos para sala de aula: plano de aula (objetivo,
+  abertura, desenvolvimento, prática e fechamento) e quadro "Sei,
+  quero saber, aprendi", para abrir e fechar um tema com a turma.
+
 ## [0.6.0] - 2026-12-24
 
 ### Adicionado
